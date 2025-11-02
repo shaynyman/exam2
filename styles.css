@@ -1,0 +1,151 @@
+/*Author: Shayna Nyman
+Date: 11/1/25
+File Name: styles.css
+*/
+
+/*Media Query for Mobile Viewport*/
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+header {
+   display: sticky;
+   top: 0;
+   gap: 10px;
+   width: 100%;
+   height: auto;
+   font-family: "Wallpoet", sans-serif;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    padding: 0 5px;
+}
+
+/*Media Query for Tablet Viewport*/
+@media screen and (min-width:600px), print {
+    .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    }
+
+    header {
+        display: flex;
+        gap: 10px;
+        padding: 10px 10px;
+        align-items: center;
+        font-size: 24pt;
+        font-family: "Wallpoet", sans-serif;
+    }
+
+    header img {
+        height: auto;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        list-style: none;
+    }
+
+    nav li {
+        padding: 0 10px;
+    }
+}
+
+/*Media Query for Desktop Viewport*/
+@media screen and (min-width:900px), print {
+    .grid {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 20px;
+        padding: 20px;
+    
+    p {
+    max-width: 800px;
+    margin: 10px auto auto 5px;
+    text-align: left;
+    }
+
+    h2 {
+        text-align: left;
+    }
+}
+
+body {
+    background: linear-gradient(to right, #f2f2f2, #b3b3b3, #737373);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+nav a{
+    font-family: "Wallpoet", sans-serif;
+    text-decoration: none;
+    font-size: 16pt;
+    display: inline-block;
+    color: #595959;
+}
+
+nav a:hover {
+    font-style: italic;
+    color:#f2f2f2;
+}
+
+nav a:visited {
+    color:black;
+}
+
+h2:first-of-type {
+  border-bottom: 2px dashed #595959;
+  padding-top: 30px;
+  text-align: left;
+}
+
+.funfact {
+    color: #595959;
+    font-weight: bold;
+}
+
+footer {
+    font-size: 10pt;
+    font-style: italic;
+    color: #595959;
+    text-align: center;
+}
+
+main, h1, h2, .funfact {
+    font-family:"Oranienbaum", serif;
+}
+
+main, .funfact {
+    font-size: 16pt;
+}
+
+.main {
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+.aside {
+    max-width: 300px;
+    margin: 10px auto;
+}
+
+.grid main, .grid aside {
+    background-color: black;
+    border-style: dashed;
+    border-color: white;
+    color: white;
+    opacity: 10%;
+}
+}
